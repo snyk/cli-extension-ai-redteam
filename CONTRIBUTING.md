@@ -6,7 +6,7 @@ This repo is intended for internal (Snyk) contributions only at this time.
 
 ### Prerequisites
 
-- Go 1.24+
+- Go 1.25+
 - Python 3.x (for pre-commit hooks)
 
 ### Install tools
